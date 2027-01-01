@@ -7,6 +7,16 @@
 // Cross-checked against the CV publication list: 95 of 98 found in the CV; not in the CV: PMID 42853072, 42843286, 37863670 (corrigendum).
 
 window.PUBLICATIONS = [
+  // PMID 43019901 (auto-added 2027-01-01; check '*' for corresponding author)
+  {
+    year: 2027,
+    type: "journal",
+    title: "mRNA-LNP vaccines targeting mutation-derived BRCA2 and p53 elicit antigen-specific immune responses in beagles",
+    authors: "Lee Y, Lee J, Oh EY, Kim Y, Jo S, Yoon S, Kim J, Choi H, Lee YS, Bae SH, Lee S, Roh G, Cho S, Cho Y, Ha D, Oh A, Lee S, Jeon S, Park HJ, Lee S, Lee SM, Nam JH",
+    venue: "Vaccine, 96, 129347",
+    doi: "10.1016/j.vaccine.2026.129347",
+    pdf: "", code: "", note: ""
+  },
   // PMID 42853072
   {
     year: 2026,
